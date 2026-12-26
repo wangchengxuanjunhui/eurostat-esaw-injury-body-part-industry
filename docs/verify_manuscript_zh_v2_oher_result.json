@@ -1,0 +1,228 @@
+{
+ "checks_total": 44,
+ "checks_failed": 0,
+ "pass": true,
+ "fails": [],
+ "checks": [
+  {
+   "label": "v1_unchanged",
+   "ok": true,
+   "detail": "b0058fbe33e33efd1ec924a8c93dcf7278e5fdb8119ef08c3ec633c7bbd3514d"
+  },
+  {
+   "label": "v2_sha",
+   "ok": true,
+   "detail": "bd5653249c4a2d191faf3649f3adb7f6e6f9a01804b43d742aeb28f0047142ea"
+  },
+  {
+   "label": "v2_lines_228",
+   "ok": true,
+   "detail": "228"
+  },
+  {
+   "label": "v2_bytes_28158",
+   "ok": true,
+   "detail": "28158"
+  },
+  {
+   "label": "v2_chars_17286",
+   "ok": true,
+   "detail": "17286"
+  },
+  {
+   "label": "v2_nonws_15522",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "same.table1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "same.table2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "same.table3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "same.refs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "same.figs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "t3note_insert",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.p1_1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.p1_2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.p1_3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.p1_4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.p1_6_abs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.p1_6_34",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.p1_6_concl",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.p2_4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.p2_5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.p1_5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.p1_6_en",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.p2_2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.removed.其余15个行业中位计数1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.removed.2014年纳入5个旗标国",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.removed.说明致死端事故集中于高风",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.removed.对应所引国内研究",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.removed.上述建议不构成对中国事故",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.wordlike_6983",
+   "ok": true,
+   "detail": "6983"
+  },
+  {
+   "label": "v2.wordlike_le7000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.zh_abs_315_429",
+   "ok": true,
+   "detail": "(315, 429)"
+  },
+  {
+   "label": "v2.zh_abs_300_500",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.en_abs_211",
+   "ok": true,
+   "detail": "211"
+  },
+  {
+   "label": "v2.same_line_count_plus2",
+   "ok": true,
+   "detail": "(226, 228)"
+  },
+  {
+   "label": "strobe.rows34",
+   "ok": true,
+   "detail": "34"
+  },
+  {
+   "label": "strobe.reported33",
+   "ok": true,
+   "detail": "{'Reported': 33, 'N/A': 1}"
+  },
+  {
+   "label": "strobe.anchors_le228",
+   "ok": true,
+   "detail": "(3, 220)"
+  },
+  {
+   "label": "strobe.v2_ref",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "strobe.check517",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "strobe.anchor_220",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "strobe.anchor_164",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "strobe.anchor_166_178",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "strobe.l160",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

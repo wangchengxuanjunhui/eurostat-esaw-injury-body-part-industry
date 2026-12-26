@@ -1,0 +1,41 @@
+{
+  "yuanyuan2023": {
+    "doi": "10.16369/j.oher.issn.1007-1326.2023.01.009",
+    "url": "https://doi.org/api/handles/10.16369/j.oher.issn.1007-1326.2023.01.009",
+    "http_status": 200,
+    "responseCode": 1,
+    "handle_urls": [
+      "https://www.chndoi.org/Resolution/Handler?doi=10.16369/j.oher.issn.1007-1326.2023.01.009",
+      "https://link.cnki.net/doi/10.16369/j.oher.issn.1007-1326.2023.01.009",
+      "https://link.oversea.cnki.net/doi/10.16369/j.oher.issn.1007-1326.2023.01.009"
+    ]
+  },
+  "maiqiuyuan2023": {
+    "doi": "10.16369/j.oher.issn.1007-1326.2023.03.023",
+    "url": "https://doi.org/api/handles/10.16369/j.oher.issn.1007-1326.2023.03.023",
+    "http_status": 200,
+    "responseCode": 1,
+    "handle_urls": [
+      "https://www.chndoi.org/Resolution/Handler?doi=10.16369/j.oher.issn.1007-1326.2023.03.023",
+      "https://link.cnki.net/doi/10.16369/j.oher.issn.1007-1326.2023.03.023",
+      "https://link.oversea.cnki.net/doi/10.16369/j.oher.issn.1007-1326.2023.03.023"
+    ]
+  },
+  "yangchunli2025": {
+    "doi": "10.16369/j.oher.issn.1007-1326.2025.250134",
+    "url": "https://doi.org/api/handles/10.16369/j.oher.issn.1007-1326.2025.250134",
+    "http_status": 200,
+    "responseCode": 1,
+    "handle_urls": [
+      "https://www.chndoi.org/Resolution/Handler?doi=10.16369/j.oher.issn.1007-1326.2025.250134",
+      "https://link.oversea.cnki.net/doi/10.16369/j.oher.issn.1007-1326.2025.250134",
+      "https://link.cnki.net/doi/10.16369/j.oher.issn.1007-1326.2025.250134"
+    ]
+  },
+  "denghuaxin2024_alt": {
+    "doi": "10.16369/j.oher.issn.1007-1326.2024.04.003",
+    "url": "https://doi.org/api/handles/10.16369/j.oher.issn.1007-1326.2024.04.003",
+    "http_status": 404,
+    "error": "HTTPError"
+  }
+}

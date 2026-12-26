@@ -1,0 +1,171 @@
+{
+ "checks": [
+  {
+   "name": "PDF 页数 9",
+   "ok": true,
+   "detail": "9"
+  },
+  {
+   "name": "每页文本非空",
+   "ok": true,
+   "detail": "[2685, 1563, 766, 969, 1174, 1530, 1269, 2124, 2891]"
+  },
+  {
+   "name": "图页各 1 张内嵌图（第 4、5、7 页）",
+   "ok": true,
+   "detail": "[0, 0, 0, 1, 1, 0, 1, 0, 0]"
+  },
+  {
+   "name": "页脚页码 1 至 9 连续",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "PDF 无 Markdown/LaTeX 残留",
+   "ok": true,
+   "detail": "{'**': 0, '##': 0, 'pipe_table': 0, 'hr': 0, 'dollar': 0, 'frac': 0, 'times': 0, 'header': 0}"
+  },
+  {
+   "name": "PDF 无未完成标记",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "PDF 匿名 15 项禁词全阴性",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "DOCX 匿名 15 项禁词全阴性",
+   "ok": true,
+   "detail": "{}"
+  },
+  {
+   "name": "PDF 参考文献 [1] 至 [15] 齐全",
+   "ok": true,
+   "detail": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]"
+  },
+  {
+   "name": "本刊自引文献本刊名出现（中文 3 条与英文 3 条）",
+   "ok": true,
+   "detail": "{'cn': 3, 'en': 3}"
+  },
+  {
+   "name": "PDF 关键结构锚点齐全",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "源稿数字 token 全部见于 PDF",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "源稿数字 token 全部见于 DOCX",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "PDF 无源稿外数字（页码除外）",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "DOCX 无源稿外数字",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "DOCX 3 个表行数 12/22/13",
+   "ok": true,
+   "detail": "[12, 22, 13]"
+  },
+  {
+   "name": "DOCX 3 张内嵌图",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "name": "DOCX 单栏 A4",
+   "ok": true,
+   "detail": "{'tables': [12, 22, 13], 'inline_images': 3, 'sections': 1, 'paras': 87, 'two_column': [], 'width_cm': 21.0, 'height_cm': 29.7, 'omml_nodes': 2}"
+  },
+  {
+   "name": "DOCX 含原生 OMML 公式",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "name": "表1 关键格复算一致",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "表2 C制造业关键格一致",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "表3 全国层关键格一致",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "tokens": {
+  "md_distinct": 375,
+  "pdf_distinct": 375,
+  "docx_distinct": 375,
+  "md_missing_in_pdf": [],
+  "md_missing_in_docx": [],
+  "extra_pdf": [],
+  "extra_docx": []
+ },
+ "pdf_pages": 9,
+ "page_chars": [
+  2685,
+  1563,
+  766,
+  969,
+  1174,
+  1530,
+  1269,
+  2124,
+  2891
+ ],
+ "images_per_page": [
+  0,
+  0,
+  0,
+  1,
+  1,
+  0,
+  1,
+  0,
+  0
+ ],
+ "docx": {
+  "tables": [
+   12,
+   22,
+   13
+  ],
+  "inline_images": 3,
+  "sections": 1,
+  "paras": 87,
+  "two_column": [],
+  "width_cm": 21.0,
+  "height_cm": 29.7,
+  "omml_nodes": 2
+ },
+ "md_sha256": "bd5653249c4a2d191faf3649f3adb7f6e6f9a01804b43d742aeb28f0047142ea",
+ "md_size": 28158,
+ "docx_sha256": "90ab842d40858e197519943c3e00e678b2506ebf11e981b75a9f39efc7d6d607",
+ "docx_size": 1237666,
+ "pdf_sha256": "5c104e4720547f1b21718a36b4246d45ab9940564ff492079aa8e55f2a0d7fce",
+ "pdf_size": 754731,
+ "strobe_sha256": "1b73bf559b6bd965870dd2f60e2289b27bc685b341d06253f7204e0d2fd26f0e",
+ "strobe_size": 19630,
+ "n_checks": 22,
+ "n_fails": 0,
+ "verdict": "PASS"
+}

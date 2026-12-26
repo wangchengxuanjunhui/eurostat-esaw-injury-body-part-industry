@@ -1,0 +1,2611 @@
+{
+ "manuscript": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-Eurostat伤害部位行业\\Manuscript_zh_v2_职业卫生与应急救援.md",
+ "sha256": "bd5653249c4a2d191faf3649f3adb7f6e6f9a01804b43d742aeb28f0047142ea",
+ "bytes": 28158,
+ "chars": 17286,
+ "nonws": 15522,
+ "lines": 228,
+ "han": 4726,
+ "tokens": 2257,
+ "wordlike": 6983,
+ "title_han": 25,
+ "zh_abstract": {
+  "han": 281,
+  "tokens": 34,
+  "wordlike": 315,
+  "chars": 429
+ },
+ "en_abstract_words": 211,
+ "refs": 15,
+ "checks_total": 517,
+ "checks_failed": 0,
+ "pass": true,
+ "fails": [],
+ "checks": [
+  {
+   "label": "spec.sha256_nonempty",
+   "ok": true,
+   "detail": "bd5653249c4a2d191faf3649f3adb7f6e6f9a01804b43d742aeb28f0047142ea"
+  },
+  {
+   "label": "spec.wordlike_le7000",
+   "ok": true,
+   "detail": "6983"
+  },
+  {
+   "label": "spec.wordlike_recorded6983",
+   "ok": true,
+   "detail": "6983"
+  },
+  {
+   "label": "spec.han_recorded4726",
+   "ok": true,
+   "detail": "4726"
+  },
+  {
+   "label": "spec.tokens_recorded2257",
+   "ok": true,
+   "detail": "2257"
+  },
+  {
+   "label": "spec.title_han_le25",
+   "ok": true,
+   "detail": "欧洲主样本国家职业事故行业伤害部位构成与严重度梯度"
+  },
+  {
+   "label": "spec.title_han25",
+   "ok": true,
+   "detail": "25"
+  },
+  {
+   "label": "spec.title_text",
+   "ok": true,
+   "detail": "欧洲主样本国家职业事故行业伤害部位构成与严重度梯度"
+  },
+  {
+   "label": "spec.zh_abstract_wordlike_300_500",
+   "ok": true,
+   "detail": "315"
+  },
+  {
+   "label": "spec.zh_abstract_chars_300_500",
+   "ok": true,
+   "detail": "429"
+  },
+  {
+   "label": "spec.zh_abstract_recorded",
+   "ok": true,
+   "detail": "(281, 34, 315, 429)"
+  },
+  {
+   "label": "spec.zh_abstract.【目的】",
+   "ok": true,
+   "detail": "missing: 【目的】"
+  },
+  {
+   "label": "spec.zh_abstract.【方法】",
+   "ok": true,
+   "detail": "missing: 【方法】"
+  },
+  {
+   "label": "spec.zh_abstract.【结果】",
+   "ok": true,
+   "detail": "missing: 【结果】"
+  },
+  {
+   "label": "spec.zh_abstract.【结论】",
+   "ok": true,
+   "detail": "missing: 【结论】"
+  },
+  {
+   "label": "spec.en_abstract_words_recorded211",
+   "ok": true,
+   "detail": "211"
+  },
+  {
+   "label": "spec.en_abstract_150_300",
+   "ok": true,
+   "detail": "211"
+  },
+  {
+   "label": "spec.en_abstract.**Objective:**",
+   "ok": true,
+   "detail": "missing: **Objective:**"
+  },
+  {
+   "label": "spec.en_abstract.**Methods:**",
+   "ok": true,
+   "detail": "missing: **Methods:**"
+  },
+  {
+   "label": "spec.en_abstract.**Results:**",
+   "ok": true,
+   "detail": "missing: **Results:**"
+  },
+  {
+   "label": "spec.en_abstract.**Conclusions:**",
+   "ok": true,
+   "detail": "missing: **Conclusions:**"
+  },
+  {
+   "label": "spec.keywords_4_7",
+   "ok": true,
+   "detail": "['安全工程', '职业事故', '伤害部位', '行业剖面', '严重度梯度', '欧洲工作事故统计']"
+  },
+  {
+   "label": "spec.keywords_6",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "label": "spec.en_keywords_6",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "label": "spec.refs_ge10",
+   "ok": true,
+   "detail": "15"
+  },
+  {
+   "label": "spec.refs_15",
+   "ok": true,
+   "detail": "15"
+  },
+  {
+   "label": "spec.refs_seq",
+   "ok": true,
+   "detail": "['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15']"
+  },
+  {
+   "label": "spec.refs_first_order",
+   "ok": true,
+   "detail": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]"
+  },
+  {
+   "label": "spec.refs_entries_15",
+   "ok": true,
+   "detail": "15"
+  },
+  {
+   "label": "spec.selfcite_oher_3",
+   "ok": true,
+   "detail": "['12', '13', '14']"
+  },
+  {
+   "label": "spec.selfcite_yuanyuan",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "spec.selfcite_mai",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "spec.selfcite_yang",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "spec.refs_recent11",
+   "ok": true,
+   "detail": "11"
+  },
+  {
+   "label": "spec.refs_english9",
+   "ok": true,
+   "detail": "9"
+  },
+  {
+   "label": "spec.selfcite_text_袁媛",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "label": "spec.selfcite_text_麦秋苑",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "label": "spec.selfcite_text_杨春丽",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "label": "spec.punct.quotes",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "label": "spec.punct.dash",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "label": "spec.punct.semi",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "label": "spec.punct.ell",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "label": "spec.no_draft.DRAFT",
+   "ok": true,
+   "detail": "DRAFT"
+  },
+  {
+   "label": "spec.no_draft.TODO",
+   "ok": true,
+   "detail": "TODO"
+  },
+  {
+   "label": "spec.no_draft.待补",
+   "ok": true,
+   "detail": "待补"
+  },
+  {
+   "label": "spec.no_draft.占位",
+   "ok": true,
+   "detail": "占位"
+  },
+  {
+   "label": "spec.no_draft.XXX",
+   "ok": true,
+   "detail": "XXX"
+  },
+  {
+   "label": "spec.anonymity.王呈瑄",
+   "ok": true,
+   "detail": "王呈瑄"
+  },
+  {
+   "label": "spec.anonymity.杨卫华",
+   "ok": true,
+   "detail": "杨卫华"
+  },
+  {
+   "label": "spec.anonymity.cumt.edu.cn",
+   "ok": true,
+   "detail": "cumt.edu.cn"
+  },
+  {
+   "label": "spec.anonymity.orcid",
+   "ok": true,
+   "detail": "orcid"
+  },
+  {
+   "label": "spec.anonymity.github.com",
+   "ok": true,
+   "detail": "github.com"
+  },
+  {
+   "label": "spec.anonymity.16263597",
+   "ok": true,
+   "detail": "16263597"
+  },
+  {
+   "label": "spec.anonymity.wcx15905213607",
+   "ok": true,
+   "detail": "wcx15905213607"
+  },
+  {
+   "label": "spec.anonymity.学号",
+   "ok": true,
+   "detail": "学号"
+  },
+  {
+   "label": "spec.block.表1",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "label": "spec.block.表2",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "label": "spec.block.表3",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "label": "spec.block.图1",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "label": "spec.block.图2",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "label": "spec.block.图3",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "label": "spec.abstract_numbers_in_body",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "label": "flow.2014.D_GE4.n_valid",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "flow.2014.D_GE4.ge90",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "flow.2014.D_GE4.main",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "flow.2014.FAT.n_valid",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "flow.2014.FAT.ge90",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "flow.2014.FAT.main",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "flow.2024.D_GE4.present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "flow.2024.D_GE4.n_valid",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "flow.2024.D_GE4.ge90",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "flow.2024.D_GE4.main",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "flow.2024.FAT.present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "flow.2024.FAT.zero",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "flow.2024.FAT.valid",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "flow.2024.FAT.ge90",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "flow.2024.FAT.main",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "flow.med.2014.D",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "flow.med.2014.F",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "flow.med.2024.D",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "flow.med.2024.F",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "table1.row:| 有TOTAL数据的国家数 | 31 ",
+   "ok": true,
+   "detail": "| 有TOTAL数据的国家数 | 31 | 30（英国缺失） |"
+  },
+  {
+   "label": "table1.row:| D_GE4有效国家数 | 31 | ",
+   "ok": true,
+   "detail": "| D_GE4有效国家数 | 31 | 30 |"
+  },
+  {
+   "label": "table1.row:| D_GE4完整度不低于0.90国家数",
+   "ok": true,
+   "detail": "| D_GE4完整度不低于0.90国家数 | 28 | 27 |"
+  },
+  {
+   "label": "table1.row:| D_GE4主样本国家数 | 25 |",
+   "ok": true,
+   "detail": "| D_GE4主样本国家数 | 25 | 27 |"
+  },
+  {
+   "label": "table1.row:| D_GE4完整度中位数 | 0.99",
+   "ok": true,
+   "detail": "| D_GE4完整度中位数 | 0.9945 | 0.9937 |"
+  },
+  {
+   "label": "table1.row:| FAT有效国家数 | 31 | 29",
+   "ok": true,
+   "detail": "| FAT有效国家数 | 31 | 29（另有IE为全零行） |"
+  },
+  {
+   "label": "table1.row:| FAT完整度不低于0.90国家数 |",
+   "ok": true,
+   "detail": "| FAT完整度不低于0.90国家数 | 18 | 19 |"
+  },
+  {
+   "label": "table1.row:| FAT主样本国家数（国家层FAT总数",
+   "ok": true,
+   "detail": "| FAT主样本国家数（国家层FAT总数不低于20起） | 12 | 14 |"
+  },
+  {
+   "label": "table1.row:| FAT完整度中位数 | 0.9362",
+   "ok": true,
+   "detail": "| FAT完整度中位数 | 0.9362 | 0.9755 |"
+  },
+  {
+   "label": "table1.row:| 同国同年主配对数 | 11 | 12",
+   "ok": true,
+   "detail": "| 同国同年主配对数 | 11 | 12 |"
+  },
+  {
+   "label": "table1.row:| 国家年b旗标国家 | BE、EL、F",
+   "ok": true,
+   "detail": "| 国家年b旗标国家 | BE、EL、FR、NL、NO | 无 |"
+  },
+  {
+   "label": "flags.2014",
+   "ok": true,
+   "detail": "['BE', 'EL', 'FR', 'NL', 'NO']"
+  },
+  {
+   "label": "flags.2024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "pairs.2024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "pairs.2014",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "nat2024D.BP5.med",
+   "ok": true,
+   "detail": "41.1468"
+  },
+  {
+   "label": "nat2024D.BP5.q1",
+   "ok": true,
+   "detail": "37.4789"
+  },
+  {
+   "label": "nat2024D.BP5.q3",
+   "ok": true,
+   "detail": "43.9172"
+  },
+  {
+   "label": "nat2024D.BP6.med",
+   "ok": true,
+   "detail": "32.0273"
+  },
+  {
+   "label": "nat2024D.BP6.q1",
+   "ok": true,
+   "detail": "29.7035"
+  },
+  {
+   "label": "nat2024D.BP6.q3",
+   "ok": true,
+   "detail": "34.0267"
+  },
+  {
+   "label": "nat2024D.BP1.med",
+   "ok": true,
+   "detail": "8.5105"
+  },
+  {
+   "label": "nat2024D.BP1.q1",
+   "ok": true,
+   "detail": "6.9581"
+  },
+  {
+   "label": "nat2024D.BP1.q3",
+   "ok": true,
+   "detail": "10.0471"
+  },
+  {
+   "label": "nat2024D.BP3.med",
+   "ok": true,
+   "detail": "5.9181"
+  },
+  {
+   "label": "nat2024D.BP3.q1",
+   "ok": true,
+   "detail": "3.8541"
+  },
+  {
+   "label": "nat2024D.BP3.q3",
+   "ok": true,
+   "detail": "11.478"
+  },
+  {
+   "label": "nat2024D.bp5_ci",
+   "ok": true,
+   "detail": "missing: BP5上肢41.15%（IQR 37.48%至43.92%）"
+  },
+  {
+   "label": "nat2024D.bp6_ci",
+   "ok": true,
+   "detail": "missing: BP6下肢32.03%（29.70%至34.03%）"
+  },
+  {
+   "label": "nat2024D.bp1_ci",
+   "ok": true,
+   "detail": "missing: BP1头部8.51%（6.96%至10.05%）"
+  },
+  {
+   "label": "nat2024D.bp3_ci",
+   "ok": true,
+   "detail": "missing: BP3背部5.92%（3.85%至11.48%）"
+  },
+  {
+   "label": "nat2024D.others",
+   "ok": true,
+   "detail": "missing: BP4 4.47%、BP7 3.13%与BP2 1.23%"
+  },
+  {
+   "label": "nat2024D_all.BP5",
+   "ok": true,
+   "detail": "40.6284"
+  },
+  {
+   "label": "nat2024D_all.BP6",
+   "ok": true,
+   "detail": "31.7069"
+  },
+  {
+   "label": "nat2024D_all.BP1",
+   "ok": true,
+   "detail": "8.7071"
+  },
+  {
+   "label": "nat2024D_all.BP3",
+   "ok": true,
+   "detail": "6.1397"
+  },
+  {
+   "label": "nat2024D_all.line",
+   "ok": true,
+   "detail": "missing: 全部有效30国前四为BP5 40.63%、BP6 31.71%、BP1 8.71%、BP3 6.14%"
+  },
+  {
+   "label": "nat2014D.BP5",
+   "ok": true,
+   "detail": "42.7475"
+  },
+  {
+   "label": "nat2014D.BP6",
+   "ok": true,
+   "detail": "29.6972"
+  },
+  {
+   "label": "nat2014D.BP1",
+   "ok": true,
+   "detail": "8.2501"
+  },
+  {
+   "label": "nat2014D.BP3",
+   "ok": true,
+   "detail": "5.4206"
+  },
+  {
+   "label": "nat2014D.line",
+   "ok": true,
+   "detail": "missing: 2014年主样本25国为BP5 42.75%、BP6 29.70%、BP1 8.25%、BP3 5.42%"
+  },
+  {
+   "label": "nat2024F.BP7.med",
+   "ok": true,
+   "detail": "53.1636"
+  },
+  {
+   "label": "nat2024F.BP7.q1",
+   "ok": true,
+   "detail": "42.6515"
+  },
+  {
+   "label": "nat2024F.BP7.q3",
+   "ok": true,
+   "detail": "59.9604"
+  },
+  {
+   "label": "nat2024F.BP1.med",
+   "ok": true,
+   "detail": "23.3172"
+  },
+  {
+   "label": "nat2024F.BP1.q1",
+   "ok": true,
+   "detail": "20.928"
+  },
+  {
+   "label": "nat2024F.BP1.q3",
+   "ok": true,
+   "detail": "28.7847"
+  },
+  {
+   "label": "nat2024F.BP4.med",
+   "ok": true,
+   "detail": "12.0833"
+  },
+  {
+   "label": "nat2024F.BP4.q1",
+   "ok": true,
+   "detail": "7.9439"
+  },
+  {
+   "label": "nat2024F.BP4.q3",
+   "ok": true,
+   "detail": "16.8364"
+  },
+  {
+   "label": "nat2024F.BP6",
+   "ok": true,
+   "detail": "1.7593"
+  },
+  {
+   "label": "nat2024F.line",
+   "ok": true,
+   "detail": "missing: BP7 53.16%（42.65%至59.96%）、BP1 23.32%（20.93%至28.78%）、BP4 12.08%（7.94%至16.84%）与BP6 1.76%"
+  },
+  {
+   "label": "nat2024F_all.BP7",
+   "ok": true,
+   "detail": "50.0"
+  },
+  {
+   "label": "nat2024F_all.BP1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "nat2024F_all.BP4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "nat2014F.BP7",
+   "ok": true,
+   "detail": "42.6515"
+  },
+  {
+   "label": "nat2014F.BP1",
+   "ok": true,
+   "detail": "29.9471"
+  },
+  {
+   "label": "nat2014F.line",
+   "ok": true,
+   "detail": "missing: 2014年FAT主样本12国全国层BP7 42.65%、BP1 29.95%"
+  },
+  {
+   "label": "table2.rows_21",
+   "ok": true,
+   "detail": "21"
+  },
+  {
+   "label": "t2.A.n",
+   "ok": true,
+   "detail": "(28, 28)"
+  },
+  {
+   "label": "t2.A.BP5",
+   "ok": true,
+   "detail": "(39.1205, 39.12)"
+  },
+  {
+   "label": "t2.A.BP6",
+   "ok": true,
+   "detail": "(34.7321, 34.73)"
+  },
+  {
+   "label": "t2.A.BP1",
+   "ok": true,
+   "detail": "(8.7803, 8.78)"
+  },
+  {
+   "label": "t2.A.BP3",
+   "ok": true,
+   "detail": "(5.7359, 5.74)"
+  },
+  {
+   "label": "t2.A.BP4",
+   "ok": true,
+   "detail": "(8.4246, 8.42)"
+  },
+  {
+   "label": "t2.A.BP7",
+   "ok": true,
+   "detail": "(2.6665, 2.67)"
+  },
+  {
+   "label": "t2.A.lead",
+   "ok": true,
+   "detail": "('BP5', 'BP5')"
+  },
+  {
+   "label": "t2.B.n",
+   "ok": true,
+   "detail": "(27, 27)"
+  },
+  {
+   "label": "t2.B.BP5",
+   "ok": true,
+   "detail": "(39.3581, 39.36)"
+  },
+  {
+   "label": "t2.B.BP6",
+   "ok": true,
+   "detail": "(32.5, 32.5)"
+  },
+  {
+   "label": "t2.B.BP1",
+   "ok": true,
+   "detail": "(7.6923, 7.69)"
+  },
+  {
+   "label": "t2.B.BP3",
+   "ok": true,
+   "detail": "(4.9451, 4.95)"
+  },
+  {
+   "label": "t2.B.BP4",
+   "ok": true,
+   "detail": "(6.8966, 6.9)"
+  },
+  {
+   "label": "t2.B.BP7",
+   "ok": true,
+   "detail": "(3.3144, 3.31)"
+  },
+  {
+   "label": "t2.B.lead",
+   "ok": true,
+   "detail": "('BP5', 'BP5')"
+  },
+  {
+   "label": "t2.C.n",
+   "ok": true,
+   "detail": "(27, 27)"
+  },
+  {
+   "label": "t2.C.BP5",
+   "ok": true,
+   "detail": "(53.3835, 53.38)"
+  },
+  {
+   "label": "t2.C.BP6",
+   "ok": true,
+   "detail": "(25.4682, 25.47)"
+  },
+  {
+   "label": "t2.C.BP1",
+   "ok": true,
+   "detail": "(8.2397, 8.24)"
+  },
+  {
+   "label": "t2.C.BP3",
+   "ok": true,
+   "detail": "(4.2634, 4.26)"
+  },
+  {
+   "label": "t2.C.BP4",
+   "ok": true,
+   "detail": "(3.4155, 3.42)"
+  },
+  {
+   "label": "t2.C.BP7",
+   "ok": true,
+   "detail": "(1.8949, 1.89)"
+  },
+  {
+   "label": "t2.C.lead",
+   "ok": true,
+   "detail": "('BP5', 'BP5')"
+  },
+  {
+   "label": "t2.D.n",
+   "ok": true,
+   "detail": "(27, 27)"
+  },
+  {
+   "label": "t2.D.BP5",
+   "ok": true,
+   "detail": "(33.3333, 33.33)"
+  },
+  {
+   "label": "t2.D.BP6",
+   "ok": true,
+   "detail": "(33.3333, 33.33)"
+  },
+  {
+   "label": "t2.D.BP1",
+   "ok": true,
+   "detail": "(9.5238, 9.52)"
+  },
+  {
+   "label": "t2.D.BP3",
+   "ok": true,
+   "detail": "(5.0079, 5.01)"
+  },
+  {
+   "label": "t2.D.BP4",
+   "ok": true,
+   "detail": "(4.6512, 4.65)"
+  },
+  {
+   "label": "t2.D.BP7",
+   "ok": true,
+   "detail": "(4.501, 4.5)"
+  },
+  {
+   "label": "t2.D.tie",
+   "ok": true,
+   "detail": "('BP5与BP6并列', 'BP5与BP6并列')"
+  },
+  {
+   "label": "t2.E.n",
+   "ok": true,
+   "detail": "(27, 27)"
+  },
+  {
+   "label": "t2.E.BP5",
+   "ok": true,
+   "detail": "(35.7159, 35.72)"
+  },
+  {
+   "label": "t2.E.BP6",
+   "ok": true,
+   "detail": "(35.6201, 35.62)"
+  },
+  {
+   "label": "t2.E.BP1",
+   "ok": true,
+   "detail": "(9.4228, 9.42)"
+  },
+  {
+   "label": "t2.E.BP3",
+   "ok": true,
+   "detail": "(7.4153, 7.42)"
+  },
+  {
+   "label": "t2.E.BP4",
+   "ok": true,
+   "detail": "(5.8594, 5.86)"
+  },
+  {
+   "label": "t2.E.BP7",
+   "ok": true,
+   "detail": "(2.7243, 2.72)"
+  },
+  {
+   "label": "t2.E.lead",
+   "ok": true,
+   "detail": "('BP5', 'BP5')"
+  },
+  {
+   "label": "t2.F.n",
+   "ok": true,
+   "detail": "(28, 28)"
+  },
+  {
+   "label": "t2.F.BP5",
+   "ok": true,
+   "detail": "(40.3498, 40.35)"
+  },
+  {
+   "label": "t2.F.BP6",
+   "ok": true,
+   "detail": "(31.5013, 31.5)"
+  },
+  {
+   "label": "t2.F.BP1",
+   "ok": true,
+   "detail": "(8.2715, 8.27)"
+  },
+  {
+   "label": "t2.F.BP3",
+   "ok": true,
+   "detail": "(6.3965, 6.4)"
+  },
+  {
+   "label": "t2.F.BP4",
+   "ok": true,
+   "detail": "(5.8239, 5.82)"
+  },
+  {
+   "label": "t2.F.BP7",
+   "ok": true,
+   "detail": "(2.8063, 2.81)"
+  },
+  {
+   "label": "t2.F.lead",
+   "ok": true,
+   "detail": "('BP5', 'BP5')"
+  },
+  {
+   "label": "t2.G.n",
+   "ok": true,
+   "detail": "(27, 27)"
+  },
+  {
+   "label": "t2.G.BP5",
+   "ok": true,
+   "detail": "(42.2145, 42.21)"
+  },
+  {
+   "label": "t2.G.BP6",
+   "ok": true,
+   "detail": "(31.25, 31.25)"
+  },
+  {
+   "label": "t2.G.BP1",
+   "ok": true,
+   "detail": "(8.3534, 8.35)"
+  },
+  {
+   "label": "t2.G.BP3",
+   "ok": true,
+   "detail": "(6.2043, 6.2)"
+  },
+  {
+   "label": "t2.G.BP4",
+   "ok": true,
+   "detail": "(3.2258, 3.23)"
+  },
+  {
+   "label": "t2.G.BP7",
+   "ok": true,
+   "detail": "(2.8708, 2.87)"
+  },
+  {
+   "label": "t2.G.lead",
+   "ok": true,
+   "detail": "('BP5', 'BP5')"
+  },
+  {
+   "label": "t2.H.n",
+   "ok": true,
+   "detail": "(27, 27)"
+  },
+  {
+   "label": "t2.H.BP5",
+   "ok": true,
+   "detail": "(29.2918, 29.29)"
+  },
+  {
+   "label": "t2.H.BP6",
+   "ok": true,
+   "detail": "(38.4201, 38.42)"
+  },
+  {
+   "label": "t2.H.BP1",
+   "ok": true,
+   "detail": "(7.9523, 7.95)"
+  },
+  {
+   "label": "t2.H.BP3",
+   "ok": true,
+   "detail": "(8.6099, 8.61)"
+  },
+  {
+   "label": "t2.H.BP4",
+   "ok": true,
+   "detail": "(4.6717, 4.67)"
+  },
+  {
+   "label": "t2.H.BP7",
+   "ok": true,
+   "detail": "(5.7177, 5.72)"
+  },
+  {
+   "label": "t2.H.lead",
+   "ok": true,
+   "detail": "('BP6', 'BP6')"
+  },
+  {
+   "label": "t2.I.n",
+   "ok": true,
+   "detail": "(27, 27)"
+  },
+  {
+   "label": "t2.I.BP5",
+   "ok": true,
+   "detail": "(50.3501, 50.35)"
+  },
+  {
+   "label": "t2.I.BP6",
+   "ok": true,
+   "detail": "(27.027, 27.03)"
+  },
+  {
+   "label": "t2.I.BP1",
+   "ok": true,
+   "detail": "(5.2431, 5.24)"
+  },
+  {
+   "label": "t2.I.BP3",
+   "ok": true,
+   "detail": "(4.4944, 4.49)"
+  },
+  {
+   "label": "t2.I.BP4",
+   "ok": true,
+   "detail": "(3.0387, 3.04)"
+  },
+  {
+   "label": "t2.I.BP7",
+   "ok": true,
+   "detail": "(3.5006, 3.5)"
+  },
+  {
+   "label": "t2.I.lead",
+   "ok": true,
+   "detail": "('BP5', 'BP5')"
+  },
+  {
+   "label": "t2.J.n",
+   "ok": true,
+   "detail": "(25, 25)"
+  },
+  {
+   "label": "t2.J.BP5",
+   "ok": true,
+   "detail": "(31.9809, 31.98)"
+  },
+  {
+   "label": "t2.J.BP6",
+   "ok": true,
+   "detail": "(33.3333, 33.33)"
+  },
+  {
+   "label": "t2.J.BP1",
+   "ok": true,
+   "detail": "(8.5714, 8.57)"
+  },
+  {
+   "label": "t2.J.BP3",
+   "ok": true,
+   "detail": "(5.6338, 5.63)"
+  },
+  {
+   "label": "t2.J.BP4",
+   "ok": true,
+   "detail": "(4.0, 4.0)"
+  },
+  {
+   "label": "t2.J.BP7",
+   "ok": true,
+   "detail": "(5.7143, 5.71)"
+  },
+  {
+   "label": "t2.J.lead",
+   "ok": true,
+   "detail": "('BP6', 'BP6')"
+  },
+  {
+   "label": "t2.K.n",
+   "ok": true,
+   "detail": "(26, 26)"
+  },
+  {
+   "label": "t2.K.BP5",
+   "ok": true,
+   "detail": "(30.2231, 30.22)"
+  },
+  {
+   "label": "t2.K.BP6",
+   "ok": true,
+   "detail": "(39.7044, 39.7)"
+  },
+  {
+   "label": "t2.K.BP1",
+   "ok": true,
+   "detail": "(8.2479, 8.25)"
+  },
+  {
+   "label": "t2.K.BP3",
+   "ok": true,
+   "detail": "(5.4686, 5.47)"
+  },
+  {
+   "label": "t2.K.BP4",
+   "ok": true,
+   "detail": "(3.4022, 3.4)"
+  },
+  {
+   "label": "t2.K.BP7",
+   "ok": true,
+   "detail": "(7.3718, 7.37)"
+  },
+  {
+   "label": "t2.K.lead",
+   "ok": true,
+   "detail": "('BP6', 'BP6')"
+  },
+  {
+   "label": "t2.L.n",
+   "ok": true,
+   "detail": "(27, 27)"
+  },
+  {
+   "label": "t2.L.BP5",
+   "ok": true,
+   "detail": "(37.8378, 37.84)"
+  },
+  {
+   "label": "t2.L.BP6",
+   "ok": true,
+   "detail": "(31.5177, 31.52)"
+  },
+  {
+   "label": "t2.L.BP1",
+   "ok": true,
+   "detail": "(8.1731, 8.17)"
+  },
+  {
+   "label": "t2.L.BP3",
+   "ok": true,
+   "detail": "(4.1667, 4.17)"
+  },
+  {
+   "label": "t2.L.BP4",
+   "ok": true,
+   "detail": "(3.8226, 3.82)"
+  },
+  {
+   "label": "t2.L.BP7",
+   "ok": true,
+   "detail": "(2.439, 2.44)"
+  },
+  {
+   "label": "t2.L.lead",
+   "ok": true,
+   "detail": "('BP5', 'BP5')"
+  },
+  {
+   "label": "t2.M.n",
+   "ok": true,
+   "detail": "(27, 27)"
+  },
+  {
+   "label": "t2.M.BP5",
+   "ok": true,
+   "detail": "(37.4116, 37.41)"
+  },
+  {
+   "label": "t2.M.BP6",
+   "ok": true,
+   "detail": "(32.4398, 32.44)"
+  },
+  {
+   "label": "t2.M.BP1",
+   "ok": true,
+   "detail": "(7.9365, 7.94)"
+  },
+  {
+   "label": "t2.M.BP3",
+   "ok": true,
+   "detail": "(6.0606, 6.06)"
+  },
+  {
+   "label": "t2.M.BP4",
+   "ok": true,
+   "detail": "(3.8394, 3.84)"
+  },
+  {
+   "label": "t2.M.BP7",
+   "ok": true,
+   "detail": "(2.5641, 2.56)"
+  },
+  {
+   "label": "t2.M.lead",
+   "ok": true,
+   "detail": "('BP5', 'BP5')"
+  },
+  {
+   "label": "t2.N.n",
+   "ok": true,
+   "detail": "(27, 27)"
+  },
+  {
+   "label": "t2.N.BP5",
+   "ok": true,
+   "detail": "(37.423, 37.42)"
+  },
+  {
+   "label": "t2.N.BP6",
+   "ok": true,
+   "detail": "(33.1497, 33.15)"
+  },
+  {
+   "label": "t2.N.BP1",
+   "ok": true,
+   "detail": "(9.4851, 9.49)"
+  },
+  {
+   "label": "t2.N.BP3",
+   "ok": true,
+   "detail": "(6.1224, 6.12)"
+  },
+  {
+   "label": "t2.N.BP4",
+   "ok": true,
+   "detail": "(3.684, 3.68)"
+  },
+  {
+   "label": "t2.N.BP7",
+   "ok": true,
+   "detail": "(4.1797, 4.18)"
+  },
+  {
+   "label": "t2.N.lead",
+   "ok": true,
+   "detail": "('BP5', 'BP5')"
+  },
+  {
+   "label": "t2.O.n",
+   "ok": true,
+   "detail": "(27, 27)"
+  },
+  {
+   "label": "t2.O.BP5",
+   "ok": true,
+   "detail": "(30.9735, 30.97)"
+  },
+  {
+   "label": "t2.O.BP6",
+   "ok": true,
+   "detail": "(36.2867, 36.29)"
+  },
+  {
+   "label": "t2.O.BP1",
+   "ok": true,
+   "detail": "(9.2573, 9.26)"
+  },
+  {
+   "label": "t2.O.BP3",
+   "ok": true,
+   "detail": "(7.0755, 7.08)"
+  },
+  {
+   "label": "t2.O.BP4",
+   "ok": true,
+   "detail": "(4.5875, 4.59)"
+  },
+  {
+   "label": "t2.O.BP7",
+   "ok": true,
+   "detail": "(4.3826, 4.38)"
+  },
+  {
+   "label": "t2.O.lead",
+   "ok": true,
+   "detail": "('BP6', 'BP6')"
+  },
+  {
+   "label": "t2.P.n",
+   "ok": true,
+   "detail": "(27, 27)"
+  },
+  {
+   "label": "t2.P.BP5",
+   "ok": true,
+   "detail": "(32.2388, 32.24)"
+  },
+  {
+   "label": "t2.P.BP6",
+   "ok": true,
+   "detail": "(41.2836, 41.28)"
+  },
+  {
+   "label": "t2.P.BP1",
+   "ok": true,
+   "detail": "(8.55, 8.55)"
+  },
+  {
+   "label": "t2.P.BP3",
+   "ok": true,
+   "detail": "(6.0606, 6.06)"
+  },
+  {
+   "label": "t2.P.BP4",
+   "ok": true,
+   "detail": "(4.0317, 4.03)"
+  },
+  {
+   "label": "t2.P.BP7",
+   "ok": true,
+   "detail": "(3.5821, 3.58)"
+  },
+  {
+   "label": "t2.P.lead",
+   "ok": true,
+   "detail": "('BP6', 'BP6')"
+  },
+  {
+   "label": "t2.Q.n",
+   "ok": true,
+   "detail": "(27, 27)"
+  },
+  {
+   "label": "t2.Q.BP5",
+   "ok": true,
+   "detail": "(34.8275, 34.83)"
+  },
+  {
+   "label": "t2.Q.BP6",
+   "ok": true,
+   "detail": "(33.5377, 33.54)"
+  },
+  {
+   "label": "t2.Q.BP1",
+   "ok": true,
+   "detail": "(8.0189, 8.02)"
+  },
+  {
+   "label": "t2.Q.BP3",
+   "ok": true,
+   "detail": "(8.7925, 8.79)"
+  },
+  {
+   "label": "t2.Q.BP4",
+   "ok": true,
+   "detail": "(4.2453, 4.25)"
+  },
+  {
+   "label": "t2.Q.BP7",
+   "ok": true,
+   "detail": "(4.17, 4.17)"
+  },
+  {
+   "label": "t2.Q.lead",
+   "ok": true,
+   "detail": "('BP5', 'BP5')"
+  },
+  {
+   "label": "t2.R.n",
+   "ok": true,
+   "detail": "(28, 28)"
+  },
+  {
+   "label": "t2.R.BP5",
+   "ok": true,
+   "detail": "(27.8889, 27.89)"
+  },
+  {
+   "label": "t2.R.BP6",
+   "ok": true,
+   "detail": "(46.2131, 46.21)"
+  },
+  {
+   "label": "t2.R.BP1",
+   "ok": true,
+   "detail": "(7.9848, 7.98)"
+  },
+  {
+   "label": "t2.R.BP3",
+   "ok": true,
+   "detail": "(5.2927, 5.29)"
+  },
+  {
+   "label": "t2.R.BP4",
+   "ok": true,
+   "detail": "(4.0387, 4.04)"
+  },
+  {
+   "label": "t2.R.BP7",
+   "ok": true,
+   "detail": "(1.598, 1.6)"
+  },
+  {
+   "label": "t2.R.lead",
+   "ok": true,
+   "detail": "('BP6', 'BP6')"
+  },
+  {
+   "label": "t2.S.n",
+   "ok": true,
+   "detail": "(27, 27)"
+  },
+  {
+   "label": "t2.S.BP5",
+   "ok": true,
+   "detail": "(38.8571, 38.86)"
+  },
+  {
+   "label": "t2.S.BP6",
+   "ok": true,
+   "detail": "(34.1954, 34.2)"
+  },
+  {
+   "label": "t2.S.BP1",
+   "ok": true,
+   "detail": "(8.1967, 8.2)"
+  },
+  {
+   "label": "t2.S.BP3",
+   "ok": true,
+   "detail": "(5.5556, 5.56)"
+  },
+  {
+   "label": "t2.S.BP4",
+   "ok": true,
+   "detail": "(2.9412, 2.94)"
+  },
+  {
+   "label": "t2.S.BP7",
+   "ok": true,
+   "detail": "(4.0, 4.0)"
+  },
+  {
+   "label": "t2.S.lead",
+   "ok": true,
+   "detail": "('BP5', 'BP5')"
+  },
+  {
+   "label": "t2.T.n",
+   "ok": true,
+   "detail": "(12, 12)"
+  },
+  {
+   "label": "t2.T.BP5",
+   "ok": true,
+   "detail": "(32.3032, 32.3)"
+  },
+  {
+   "label": "t2.T.BP6",
+   "ok": true,
+   "detail": "(34.6429, 34.64)"
+  },
+  {
+   "label": "t2.T.BP1",
+   "ok": true,
+   "detail": "(3.3675, 3.37)"
+  },
+  {
+   "label": "t2.T.BP3",
+   "ok": true,
+   "detail": "(10.8352, 10.84)"
+  },
+  {
+   "label": "t2.T.BP4",
+   "ok": true,
+   "detail": "(1.7544, 1.75)"
+  },
+  {
+   "label": "t2.T.BP7",
+   "ok": true,
+   "detail": "(4.1412, 4.14)"
+  },
+  {
+   "label": "t2.T.lead",
+   "ok": true,
+   "detail": "('BP6', 'BP6')"
+  },
+  {
+   "label": "t2.U.n",
+   "ok": true,
+   "detail": "(14, 14)"
+  },
+  {
+   "label": "t2.U.BP5",
+   "ok": true,
+   "detail": "(29.1667, 29.17)"
+  },
+  {
+   "label": "t2.U.BP6",
+   "ok": true,
+   "detail": "(8.3333, 8.33)"
+  },
+  {
+   "label": "t2.U.BP1",
+   "ok": true,
+   "detail": "(0.0, 0.0)"
+  },
+  {
+   "label": "t2.U.BP3",
+   "ok": true,
+   "detail": "(6.7568, 6.76)"
+  },
+  {
+   "label": "t2.U.BP4",
+   "ok": true,
+   "detail": "(0.0, 0.0)"
+  },
+  {
+   "label": "t2.U.BP7",
+   "ok": true,
+   "detail": "(0.0, 0.0)"
+  },
+  {
+   "label": "t2.U.lead",
+   "ok": true,
+   "detail": "('BP5', 'BP5')"
+  },
+  {
+   "label": "t2.lead_counts",
+   "ok": true,
+   "detail": "(13, 7, 1)"
+  },
+  {
+   "label": "t2.lead_text",
+   "ok": true,
+   "detail": "missing: 21个行业中13个以BP5上肢为单独中位首位，7个以BP6下肢为单独中位首位，D电力与燃气BP5与BP6均为33.33%并列首位"
+  },
+  {
+   "label": "t2.C.max",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "t2.I.second",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "t2.R.min",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "t2.text.bp5",
+   "ok": true,
+   "detail": "missing: BP5中位份额最高为C制造业53.38%、I住宿与餐饮50.35%，最低为R娱乐文化27.89%"
+  },
+  {
+   "label": "t2.bp6.H",
+   "ok": true,
+   "detail": "38.4201"
+  },
+  {
+   "label": "t2.bp6.K",
+   "ok": true,
+   "detail": "39.7044"
+  },
+  {
+   "label": "t2.bp6.R",
+   "ok": true,
+   "detail": "46.2131"
+  },
+  {
+   "label": "t2.text.bp6",
+   "ok": true,
+   "detail": "missing: H运输与仓储38.42%、K金融与保险39.70%、R娱乐与文化46.21%等7个"
+  },
+  {
+   "label": "t2.bp6.range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "t2.text.bp6_range",
+   "ok": true,
+   "detail": "missing: BP6跨度从C的25.47%到R的46.21%"
+  },
+  {
+   "label": "t2.bp7.range",
+   "ok": true,
+   "detail": "(0.0, 7.3718)"
+  },
+  {
+   "label": "t2.bp7.top3",
+   "ok": true,
+   "detail": "[('K', 7.3718), ('H', 5.7177), ('J', 5.7143)]"
+  },
+  {
+   "label": "t2.text.bp7_range",
+   "ok": true,
+   "detail": "missing: BP7在D_GE4各行业中位0.00%至7.37%"
+  },
+  {
+   "label": "t2.2014.lead_counts",
+   "ok": true,
+   "detail": "(15, 6)"
+  },
+  {
+   "label": "t2.text.2014_lead",
+   "ok": true,
+   "detail": "missing: 2014年行业首位为15个BP5与6个BP6"
+  },
+  {
+   "label": "t2.T.2014n",
+   "ok": true,
+   "detail": "9"
+  },
+  {
+   "label": "t2.T.2024n",
+   "ok": true,
+   "detail": "12"
+  },
+  {
+   "label": "t2.T.lead_change",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "t2.text.T_change",
+   "ok": true,
+   "detail": "missing: T的样本国家数由9国增至12国后首位由BP5变为BP6"
+  },
+  {
+   "label": "t2.D.2014vals",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "t2.text.D_change",
+   "ok": true,
+   "detail": "missing: D由BP5 40.00%对BP6 32.21%变为并列"
+  },
+  {
+   "label": "t3.adequate_five",
+   "ok": true,
+   "detail": "['A', 'C', 'F', 'G', 'H']"
+  },
+  {
+   "label": "t3.fat_bp7_range",
+   "ok": true,
+   "detail": "(48.3173, 65.5172)"
+  },
+  {
+   "label": "t3.fat_bp1_range",
+   "ok": true,
+   "detail": "(15.3846, 25.7075)"
+  },
+  {
+   "label": "t3.fat_range_text",
+   "ok": true,
+   "detail": "missing: BP7中位48.32%至65.52%，BP1中位15.38%至25.71%"
+  },
+  {
+   "label": "t3.fat_adequate_text",
+   "ok": true,
+   "detail": "missing: 计数充足行业为A、C、F、G、H五行业，行业FAT中位计数7至17起"
+  },
+  {
+   "label": "table3.rows_12",
+   "ok": true,
+   "detail": "12"
+  },
+  {
+   "label": "t3.TOTAL.np",
+   "ok": true,
+   "detail": "(12, 12)"
+  },
+  {
+   "label": "t3.TOTAL.BP7",
+   "ok": true,
+   "detail": "(50.6213, '50.62')"
+  },
+  {
+   "label": "t3.TOTAL.BP5",
+   "ok": true,
+   "detail": "(-40.1415, '−40.14')"
+  },
+  {
+   "label": "t3.TOTAL.BP1",
+   "ok": true,
+   "detail": "(16.0237, '16.02')"
+  },
+  {
+   "label": "t3.TOTAL.BP4",
+   "ok": true,
+   "detail": "(8.683, '8.68')"
+  },
+  {
+   "label": "t3.TOTAL.fatmed",
+   "ok": true,
+   "detail": "(79.5, '79.5')"
+  },
+  {
+   "label": "t3.A.np",
+   "ok": true,
+   "detail": "(15, 15)"
+  },
+  {
+   "label": "t3.A.BP7",
+   "ok": true,
+   "detail": "(43.617, '43.62')"
+  },
+  {
+   "label": "t3.A.BP5",
+   "ok": true,
+   "detail": "(-37.1333, '−37.13')"
+  },
+  {
+   "label": "t3.A.BP1",
+   "ok": true,
+   "detail": "(15.977, '15.98')"
+  },
+  {
+   "label": "t3.A.BP4",
+   "ok": true,
+   "detail": "(11.5846, '11.58')"
+  },
+  {
+   "label": "t3.A.fatmed",
+   "ok": true,
+   "detail": "(7.0, '7.0')"
+  },
+  {
+   "label": "t3.C.np",
+   "ok": true,
+   "detail": "(13, 13)"
+  },
+  {
+   "label": "t3.C.BP7",
+   "ok": true,
+   "detail": "(46.9039, '46.90')"
+  },
+  {
+   "label": "t3.C.BP5",
+   "ok": true,
+   "detail": "(-51.6048, '−51.60')"
+  },
+  {
+   "label": "t3.C.BP1",
+   "ok": true,
+   "detail": "(15.197, '15.20')"
+  },
+  {
+   "label": "t3.C.BP4",
+   "ok": true,
+   "detail": "(13.4806, '13.48')"
+  },
+  {
+   "label": "t3.C.fatmed",
+   "ok": true,
+   "detail": "(10.0, '10.0')"
+  },
+  {
+   "label": "t3.E.np",
+   "ok": true,
+   "detail": "(12, 12)"
+  },
+  {
+   "label": "t3.E.BP7",
+   "ok": true,
+   "detail": "(45.5433, '45.54')"
+  },
+  {
+   "label": "t3.E.BP5",
+   "ok": true,
+   "detail": "(-35.8156, '−35.82')"
+  },
+  {
+   "label": "t3.E.BP1",
+   "ok": true,
+   "detail": "(10.8386, '10.84')"
+  },
+  {
+   "label": "t3.E.BP4",
+   "ok": true,
+   "detail": "(-3.808, '−3.81')"
+  },
+  {
+   "label": "t3.E.fatmed",
+   "ok": true,
+   "detail": "(4.0, '4.0')"
+  },
+  {
+   "label": "t3.F.np",
+   "ok": true,
+   "detail": "(12, 12)"
+  },
+  {
+   "label": "t3.F.BP7",
+   "ok": true,
+   "detail": "(44.2358, '44.24')"
+  },
+  {
+   "label": "t3.F.BP5",
+   "ok": true,
+   "detail": "(-38.9682, '−38.97')"
+  },
+  {
+   "label": "t3.F.BP1",
+   "ok": true,
+   "detail": "(14.3041, '14.30')"
+  },
+  {
+   "label": "t3.F.BP4",
+   "ok": true,
+   "detail": "(0.8497, '0.85')"
+  },
+  {
+   "label": "t3.F.fatmed",
+   "ok": true,
+   "detail": "(17.0, '17.0')"
+  },
+  {
+   "label": "t3.G.np",
+   "ok": true,
+   "detail": "(10, 10)"
+  },
+  {
+   "label": "t3.G.BP7",
+   "ok": true,
+   "detail": "(63.096, '63.10')"
+  },
+  {
+   "label": "t3.G.BP5",
+   "ok": true,
+   "detail": "(-42.705, '−42.70')"
+  },
+  {
+   "label": "t3.G.BP1",
+   "ok": true,
+   "detail": "(6.2731, '6.27')"
+  },
+  {
+   "label": "t3.G.BP4",
+   "ok": true,
+   "detail": "(1.7809, '1.78')"
+  },
+  {
+   "label": "t3.G.fatmed",
+   "ok": true,
+   "detail": "(13.0, '13.0')"
+  },
+  {
+   "label": "t3.H.np",
+   "ok": true,
+   "detail": "(13, 13)"
+  },
+  {
+   "label": "t3.H.BP7",
+   "ok": true,
+   "detail": "(55.4514, '55.45')"
+  },
+  {
+   "label": "t3.H.BP5",
+   "ok": true,
+   "detail": "(-28.2735, '−28.27')"
+  },
+  {
+   "label": "t3.H.BP1",
+   "ok": true,
+   "detail": "(9.0711, '9.07')"
+  },
+  {
+   "label": "t3.H.BP4",
+   "ok": true,
+   "detail": "(3.0206, '3.02')"
+  },
+  {
+   "label": "t3.H.fatmed",
+   "ok": true,
+   "detail": "(11.0, '11.0')"
+  },
+  {
+   "label": "t3.I.np",
+   "ok": true,
+   "detail": "(11, 11)"
+  },
+  {
+   "label": "t3.I.BP7",
+   "ok": true,
+   "detail": "(0.0, '0.00')"
+  },
+  {
+   "label": "t3.I.BP5",
+   "ok": true,
+   "detail": "(-54.2373, '−54.24')"
+  },
+  {
+   "label": "t3.I.BP1",
+   "ok": true,
+   "detail": "(30.3283, '30.33')"
+  },
+  {
+   "label": "t3.I.BP4",
+   "ok": true,
+   "detail": "(-2.2857, '−2.29')"
+  },
+  {
+   "label": "t3.I.fatmed",
+   "ok": true,
+   "detail": "(1.0, '1.0')"
+  },
+  {
+   "label": "t3.M.np",
+   "ok": true,
+   "detail": "(10, 10)"
+  },
+  {
+   "label": "t3.M.BP7",
+   "ok": true,
+   "detail": "(73.7762, '73.78')"
+  },
+  {
+   "label": "t3.M.BP5",
+   "ok": true,
+   "detail": "(-37.3893, '−37.39')"
+  },
+  {
+   "label": "t3.M.BP1",
+   "ok": true,
+   "detail": "(-6.1137, '−6.11')"
+  },
+  {
+   "label": "t3.M.BP4",
+   "ok": true,
+   "detail": "(-3.3454, '−3.35')"
+  },
+  {
+   "label": "t3.M.fatmed",
+   "ok": true,
+   "detail": "(1.0, '1.0')"
+  },
+  {
+   "label": "t3.N.np",
+   "ok": true,
+   "detail": "(13, 13)"
+  },
+  {
+   "label": "t3.N.BP7",
+   "ok": true,
+   "detail": "(60.6719, '60.67')"
+  },
+  {
+   "label": "t3.N.BP5",
+   "ok": true,
+   "detail": "(-39.134, '−39.13')"
+  },
+  {
+   "label": "t3.N.BP1",
+   "ok": true,
+   "detail": "(7.4546, '7.45')"
+  },
+  {
+   "label": "t3.N.BP4",
+   "ok": true,
+   "detail": "(-3.6585, '−3.66')"
+  },
+  {
+   "label": "t3.N.fatmed",
+   "ok": true,
+   "detail": "(3.5, '3.5')"
+  },
+  {
+   "label": "t3.O.np",
+   "ok": true,
+   "detail": "(14, 14)"
+  },
+  {
+   "label": "t3.O.BP7",
+   "ok": true,
+   "detail": "(29.5113, '29.51')"
+  },
+  {
+   "label": "t3.O.BP5",
+   "ok": true,
+   "detail": "(-32.692, '−32.69')"
+  },
+  {
+   "label": "t3.O.BP1",
+   "ok": true,
+   "detail": "(-2.7403, '−2.74')"
+  },
+  {
+   "label": "t3.O.BP4",
+   "ok": true,
+   "detail": "(-3.558, '−3.56')"
+  },
+  {
+   "label": "t3.O.fatmed",
+   "ok": true,
+   "detail": "(2.5, '2.5')"
+  },
+  {
+   "label": "t3.P.np",
+   "ok": true,
+   "detail": "(10, 10)"
+  },
+  {
+   "label": "t3.P.BP7",
+   "ok": true,
+   "detail": "(15.8731, '15.87')"
+  },
+  {
+   "label": "t3.P.BP5",
+   "ok": true,
+   "detail": "(-31.7391, '−31.74')"
+  },
+  {
+   "label": "t3.P.BP1",
+   "ok": true,
+   "detail": "(-6.0731, '−6.07')"
+  },
+  {
+   "label": "t3.P.BP4",
+   "ok": true,
+   "detail": "(-3.8679, '−3.87')"
+  },
+  {
+   "label": "t3.P.fatmed",
+   "ok": true,
+   "detail": "(1.0, '1.0')"
+  },
+  {
+   "label": "paired.TOTAL.BP7",
+   "ok": true,
+   "detail": "50.6213"
+  },
+  {
+   "label": "paired.TOTAL.BP1",
+   "ok": true,
+   "detail": "16.0237"
+  },
+  {
+   "label": "paired.TOTAL.BP4",
+   "ok": true,
+   "detail": "8.683"
+  },
+  {
+   "label": "paired.TOTAL.BP5",
+   "ok": true,
+   "detail": "-40.1415"
+  },
+  {
+   "label": "paired.TOTAL.BP6",
+   "ok": true,
+   "detail": "-31.9851"
+  },
+  {
+   "label": "paired.TOTAL.BP3",
+   "ok": true,
+   "detail": "-2.9445"
+  },
+  {
+   "label": "paired.BP7.ci",
+   "ok": true,
+   "detail": "(38.9117, 57.7774)"
+  },
+  {
+   "label": "paired.BP7.wilcox",
+   "ok": true,
+   "detail": "0.002526"
+  },
+  {
+   "label": "paired.BP7.q",
+   "ok": true,
+   "detail": "0.004042"
+  },
+  {
+   "label": "paired.BP7.pos",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "paired.BP5.pos0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "paired.BP5.ci",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "paired.BP3.q",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "paired.sign_p.BP7",
+   "ok": true,
+   "detail": "0.000488"
+  },
+  {
+   "label": "paired.perm_p.BP7",
+   "ok": true,
+   "detail": "0.00035"
+  },
+  {
+   "label": "paired.sign_p.BP5",
+   "ok": true,
+   "detail": "0.000488"
+  },
+  {
+   "label": "paired.perm_p.BP5",
+   "ok": true,
+   "detail": "0.00035"
+  },
+  {
+   "label": "paired.sign_p.BP6",
+   "ok": true,
+   "detail": "0.000488"
+  },
+  {
+   "label": "paired.perm_p.BP6",
+   "ok": true,
+   "detail": "0.00035"
+  },
+  {
+   "label": "paired.sign_p.BP1",
+   "ok": true,
+   "detail": "0.000488"
+  },
+  {
+   "label": "paired.perm_p.BP1",
+   "ok": true,
+   "detail": "0.00035"
+  },
+  {
+   "label": "paired.sign_p.BP4",
+   "ok": true,
+   "detail": "0.000488"
+  },
+  {
+   "label": "paired.perm_p.BP4",
+   "ok": true,
+   "detail": "0.00035"
+  },
+  {
+   "label": "paired.sign_perm_text",
+   "ok": true,
+   "detail": "missing: 精确符号检验p均为0.0005，20,000次置换检验p均小于0.001"
+  },
+  {
+   "label": "paired.bp7_wilcox_text",
+   "ok": true,
+   "detail": "missing: Wilcoxon p=0.0025，BH q=0.0040，bootstrap 95%区间38.91至57.78"
+  },
+  {
+   "label": "paired.bp5_ci_text",
+   "ok": true,
+   "detail": "missing: BP5上肢−40.14（0对为正，q=0.0040，区间−43.48至−38.08）"
+  },
+  {
+   "label": "multi.stat",
+   "ok": true,
+   "detail": "5489.280092857113"
+  },
+  {
+   "label": "multi.sign_patterns",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "multi.p",
+   "ok": true,
+   "detail": "0.00048828125"
+  },
+  {
+   "label": "multi.unanimous",
+   "ok": true,
+   "detail": "['BP1', 'BP4', 'BP5', 'BP6', 'BP7']"
+  },
+  {
+   "label": "multi.text",
+   "ok": true,
+   "detail": "missing: 8类均值向量平方和（5,489.28）的4,096种符号翻转精确多元置换检验p=0.0005"
+  },
+  {
+   "label": "paired.alt.comp90.np",
+   "ok": true,
+   "detail": "17"
+  },
+  {
+   "label": "paired.alt.allvalid.np",
+   "ok": true,
+   "detail": "29"
+  },
+  {
+   "label": "paired.alt.y2014.np",
+   "ok": true,
+   "detail": "11"
+  },
+  {
+   "label": "paired.alt.vals17",
+   "ok": true,
+   "detail": "['50.77', '-40.06', '14.11', '9.00']"
+  },
+  {
+   "label": "paired.alt.vals29",
+   "ok": true,
+   "detail": "['46.31', '-39.72', '14.91', '8.36']"
+  },
+  {
+   "label": "paired.alt.vals14",
+   "ok": true,
+   "detail": "['39.69', '-40.03', '17.51', '14.80']"
+  },
+  {
+   "label": "paired.alt.text",
+   "ok": true,
+   "detail": "missing: BP7为50.77、46.31与39.69，BP5为−40.06、−39.72与−40.03，BP1为14.11、14.91与17.51，BP4为9.00、8.36与14.80"
+  },
+  {
+   "label": "paired.reportable_11",
+   "ok": true,
+   "detail": "['A', 'C', 'E', 'F', 'G', 'H', 'I', 'M', 'N', 'O', 'P']"
+  },
+  {
+   "label": "paired.nonreportable_10",
+   "ok": true,
+   "detail": "['B', 'D', 'J', 'K', 'L', 'Q', 'R', 'S', 'T', 'U']"
+  },
+  {
+   "label": "paired.ind.bp5_range",
+   "ok": true,
+   "detail": "(-54.2373, -28.2735)"
+  },
+  {
+   "label": "paired.ind.bp5_all_neg",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "paired.ind.bp7_pos10",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "label": "paired.ind.bp7_I0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "paired.ind.bp7_M",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "paired.ind.bp1_M",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "paired.ind.bp1_I",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "paired.ind.text",
+   "ok": true,
+   "detail": "missing: BP5中位配对差在全部11个行业均为负（−54.24至−28.27），BP7有10个行业为正，范围为I住宿与餐饮的0.00%到M专业科技的73.78%，BP1为M的−6.11%到I的30.33%"
+  },
+  {
+   "label": "paired.ind.adequate",
+   "ok": true,
+   "detail": "missing: A、C、F、G、H五行业行业FAT中位计数7至17起"
+  },
+  {
+   "label": "paired.ind.exploratory",
+   "ok": true,
+   "detail": "missing: E、I、M、N、O、P六行业1至4起"
+  },
+  {
+   "label": "change.BP6",
+   "ok": true,
+   "detail": "(1.4746, 18, 6)"
+  },
+  {
+   "label": "change.BP6.pq",
+   "ok": true,
+   "detail": "(0.004086, 0.030212)"
+  },
+  {
+   "label": "change.BP2",
+   "ok": true,
+   "detail": "(-0.1993, 5, 19)"
+  },
+  {
+   "label": "change.BP2.pq",
+   "ok": true,
+   "detail": "(0.007553, 0.030212)"
+  },
+  {
+   "label": "change.text",
+   "ok": true,
+   "detail": "missing: BP6下肢+1.47个百分点（18升6降，p=0.0041，q=0.0302）与BP2颈部−0.20（5升19降，p=0.0076，q=0.0302）"
+  },
+  {
+   "label": "change.FAT.np",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "label": "change.FAT.none_passed",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "label": "change.FAT.absmax",
+   "ok": true,
+   "detail": "[('BP4', -6.2342), ('BP7', 5.0025)]"
+  },
+  {
+   "label": "change.FAT.text",
+   "ok": true,
+   "detail": "missing: FAT的10对中无类别通过探索性BH校正，绝对值最大的BP4为−6.23与BP7为+5.00"
+  },
+  {
+   "label": "sens.comp.ns",
+   "ok": true,
+   "detail": "[27, 27, 27, 25]"
+  },
+  {
+   "label": "sens.comp.bp5",
+   "ok": true,
+   "detail": "['41.15', '41.15', '41.15', '41.15']"
+  },
+  {
+   "label": "sens.comp.text",
+   "ok": true,
+   "detail": "missing: 完整度门槛0.80、0.85、0.90与0.95下2024年D_GE4主样本为27、27、27与25国，BP5恒为41.15%"
+  },
+  {
+   "label": "sens.fat.nps",
+   "ok": true,
+   "detail": "[17, 13, 12, 11, 9]"
+  },
+  {
+   "label": "sens.fat.bp7r",
+   "ok": true,
+   "detail": "(50.4695, 50.7732)"
+  },
+  {
+   "label": "sens.fat.bp5r",
+   "ok": true,
+   "detail": "(-40.7434, -39.5396)"
+  },
+  {
+   "label": "sens.fat.text",
+   "ok": true,
+   "detail": "missing: FAT计数门槛0、10、20、30与50起下配对数17、13、12、11与9，配对BP7中位50.47至50.77，BP5为−40.74至−39.54"
+  },
+  {
+   "label": "sens.denom.maxdiff",
+   "ok": true,
+   "detail": "2.271499999999996"
+  },
+  {
+   "label": "sens.denom.text",
+   "ok": true,
+   "detail": "missing: 分母换为TOTAL后中位份额差额最大2.27个百分点"
+  },
+  {
+   "label": "sens.eu27.fatcomp",
+   "ok": true,
+   "detail": "0.7336"
+  },
+  {
+   "label": "sens.eu27.fatbp7",
+   "ok": true,
+   "detail": "43.9676"
+  },
+  {
+   "label": "sens.eu27.text",
+   "ok": true,
+   "detail": "missing: EU27_2020官方汇总2024年FAT完整度仅0.7336、BP7 43.97%"
+  },
+  {
+   "label": "sens.flag.D",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "sens.flag.F",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "sens.flag.text",
+   "ok": true,
+   "detail": "missing: D_GE4并入BE、EL与FR三国（25国增至28国），BP5从42.75%变为42.71%。FAT并入BE、EL与NL三国（12国增至15国），BP7从42.65%变为41.67%。NL与NO非致死完整度低于0.90，未"
+  },
+  {
+   "label": "sens.broad.goods",
+   "ok": true,
+   "detail": "46.9328"
+  },
+  {
+   "label": "sens.broad.services",
+   "ok": true,
+   "detail": "35.9642"
+  },
+  {
+   "label": "sens.broad.FAT",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "sens.broad.text",
+   "ok": true,
+   "detail": "missing: 合并大类后D_GE4货物生产组BP5 46.93%，服务组35.96%，FAT合并组不可报告"
+  },
+  {
+   "label": "bias.low_completeness",
+   "ok": true,
+   "detail": "{'CH': 4.9, 'NL': 73.4, 'NO': 16.9}"
+  },
+  {
+   "label": "bias.unk_share",
+   "ok": true,
+   "detail": "{'CH': 95.1, 'NL': 26.6, 'NO': 83.1}"
+  },
+  {
+   "label": "bias.low_text",
+   "ok": true,
+   "detail": "missing: 瑞士4.9%、荷兰73.4%与挪威16.9%"
+  },
+  {
+   "label": "bias.unk_text",
+   "ok": true,
+   "detail": "missing: 95.1%、26.6%与83.1%"
+  },
+  {
+   "label": "bias.fat_valid_29",
+   "ok": true,
+   "detail": "29"
+  },
+  {
+   "label": "bias.fat_not_main",
+   "ok": true,
+   "detail": "['BE', 'CY', 'CZ', 'DK', 'EE', 'FR', 'HR', 'IS', 'IT', 'LU', 'LV', 'MT', 'NO', 'SE', 'SI']"
+  },
+  {
+   "label": "bias.fat_not_main_text",
+   "ok": true,
+   "detail": "missing: BE、CY、CZ、DK、EE、FR、HR、IS、IT、LU、LV、MT、NO、SE与SI"
+  },
+  {
+   "label": "bias.uk_missing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "bias.ie_zero",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "bias.missing_text",
+   "ok": true,
+   "detail": "missing: 2024年英国缺失，爱尔兰FAT为全零行"
+  },
+  {
+   "label": "flags.2014_list",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "flow.text.flagflow",
+   "ok": true,
+   "detail": "missing: 5个b旗标国（BE、EL、FR、NL、NO）中，D_GE4达门槛的28国含BE、EL、FR，剔除后主样本25国，FAT达门槛的18国含BE、EL、NL，剔除后余15国，再剔除国家层FAT总数低于20起的CY、IS、MT，得"
+  },
+  {
+   "label": "concl.key",
+   "ok": true,
+   "detail": "missing: 同国同年12对中全身与多处高于非致死端50.62个百分点，方向与2014年11对一致"
+  },
+  {
+   "label": "v2.p1_1",
+   "ok": true,
+   "detail": "missing: 其余15个有FAT数据的行业中，E、I、M、N、O、P六行业已在表3以†列示，只作探索性参考。B、D、J、K、L、Q、R、S、T九行业只列补充材料。U无FAT数据。"
+  },
+  {
+   "label": "v2.p1_2",
+   "ok": true,
+   "detail": "missing: 2014年按严重度纳入达标的旗标国后，D_GE4并入BE、EL与FR三国（25国增至28国），BP5从42.75%变为42.71%。FAT并入BE、EL与NL三国（12国增至15国），BP7从42.65%变为41.67%。"
+  },
+  {
+   "label": "v2.p1_3",
+   "ok": true,
+   "detail": "missing: 对国内职业伤害监测，统计口径层面可参照将伤害部位按统一定义分类并单列未指明部位，构成表并列分母、有效报告单位数与完整度，严重度比较在同一报告单位集合内配对并报告区间估计[9-11]。上述提示不涉及对中国事故数据的推断。"
+  },
+  {
+   "label": "v2.p1_3_no_old_claim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.p1_4",
+   "ok": true,
+   "detail": "missing: 麦秋苑等报道的盲目施救事故[13]提示关注有限空间等高风险作业与救援场景的致死风险"
+  },
+  {
+   "label": "v2.p1_4_old_removed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.p1_5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.p1_6_zh_abs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.p1_6_en_abs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.p1_6_34",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.p1_6_concl",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.p2_1",
+   "ok": true,
+   "detail": "missing: FAT主样本14国中瑞士与荷兰因非致死完整度4.9%与73.4%未入D_GE4主样本，故主配对为12对。"
+  },
+  {
+   "label": "v2.p2_2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.p2_4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "label": "v2.p2_5",
+   "ok": true,
+   "detail": "missing: 各国对全身与多处等类别的编码倾向差异难以校正"
+  },
+  {
+   "label": "v2.wordlike_le7000",
+   "ok": true,
+   "detail": "6983"
+  }
+ ]
+}
