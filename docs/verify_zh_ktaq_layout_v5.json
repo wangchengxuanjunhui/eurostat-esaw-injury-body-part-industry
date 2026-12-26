@@ -1,0 +1,688 @@
+{
+  "checks": 135,
+  "failed": 0,
+  "pass": true,
+  "pdf_pages": 12,
+  "docx_bytes": 1242552,
+  "pdf_bytes": 807310,
+  "md_sha256": "062bd855d07f6b09e258c85d9b644a292c124d33f0dd7744c41e20e928bfa495",
+  "docx_sha256": "2eb1093e72cd50ba670940dfcb138b51cbf14f09316445f19f298610fd4c0361",
+  "pdf_sha256": "b8aeb087ca0fad330101ad843d20a9508c17e0435ecbb859424e327e86c4d372",
+  "checks_detail": [
+    {
+      "name": "md_sha_unchanged",
+      "ok": true,
+      "detail": "062bd855d07f6b09e258c85d9b644a292c124d33f0dd7744c41e20e928bfa495"
+    },
+    {
+      "name": "md_lines_242",
+      "ok": true,
+      "detail": "242"
+    },
+    {
+      "name": "pdf_pages_8_to_16",
+      "ok": true,
+      "detail": "12"
+    },
+    {
+      "name": "sections_1",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "section_single_column",
+      "ok": true,
+      "detail": "[['1']]"
+    },
+    {
+      "name": "a4_page",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "margins_2.5cm",
+      "ok": true,
+      "detail": "[2.5, 2.5, 2.5, 2.5]"
+    },
+    {
+      "name": "title_25_cjk",
+      "ok": true,
+      "detail": "25"
+    },
+    {
+      "name": "title_in_docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "english_title_in_docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "english_title_in_pdf",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cn_classification",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "anonymous_no_王呈瑄",
+      "ok": true,
+      "detail": "王呈瑄"
+    },
+    {
+      "name": "anonymous_no_WANG Chengxuan",
+      "ok": true,
+      "detail": "WANG Chengxuan"
+    },
+    {
+      "name": "anonymous_no_中国矿业大学",
+      "ok": true,
+      "detail": "中国矿业大学"
+    },
+    {
+      "name": "anonymous_no_cumt.edu.cn",
+      "ok": true,
+      "detail": "cumt.edu.cn"
+    },
+    {
+      "name": "anonymous_no_16263597",
+      "ok": true,
+      "detail": "16263597"
+    },
+    {
+      "name": "anonymous_no_15905213607",
+      "ok": true,
+      "detail": "15905213607"
+    },
+    {
+      "name": "anonymous_no_0009-0002-9609-2968",
+      "ok": true,
+      "detail": "0009-0002-9609-2968"
+    },
+    {
+      "name": "anonymous_no_github.com",
+      "ok": true,
+      "detail": "github.com"
+    },
+    {
+      "name": "anonymous_no_wangchengxuanjunhui",
+      "ok": true,
+      "detail": "wangchengxuanjunhui"
+    },
+    {
+      "name": "anonymous_no_作者简介",
+      "ok": true,
+      "detail": "作者简介"
+    },
+    {
+      "name": "anonymous_no_通信作者",
+      "ok": true,
+      "detail": "通信作者"
+    },
+    {
+      "name": "anonymous_no_收稿日期",
+      "ok": true,
+      "detail": "收稿日期"
+    },
+    {
+      "name": "anonymous_no_通信地址",
+      "ok": true,
+      "detail": "通信地址"
+    },
+    {
+      "name": "zh_abstract_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zh_abstract_4labels",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zh_abstract_wordlike_300",
+      "ok": true,
+      "detail": "300"
+    },
+    {
+      "name": "zh_abstract_cjk_250_to_300",
+      "ok": true,
+      "detail": "267"
+    },
+    {
+      "name": "zh_keywords_6",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "zh_keywords_first_safety_engineering",
+      "ok": true,
+      "detail": "安全工程"
+    },
+    {
+      "name": "zh_keywords_in_docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "en_abstract_4labels",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "en_abstract_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "en_abstract_ge_300_words",
+      "ok": true,
+      "detail": "400"
+    },
+    {
+      "name": "en_keywords_6",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "en_keywords_first_safety_engineering",
+      "ok": true,
+      "detail": "Safety engineering"
+    },
+    {
+      "name": "en_keywords_in_docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all_body_paragraphs_present",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "heading:1 引言",
+      "ok": true,
+      "detail": "1 引言"
+    },
+    {
+      "name": "heading:2 数据与方法",
+      "ok": true,
+      "detail": "2 数据与方法"
+    },
+    {
+      "name": "heading:3 结果",
+      "ok": true,
+      "detail": "3 结果"
+    },
+    {
+      "name": "heading:4 讨论",
+      "ok": true,
+      "detail": "4 讨论"
+    },
+    {
+      "name": "heading:5 结论",
+      "ok": true,
+      "detail": "5 结论"
+    },
+    {
+      "name": "heading:声明",
+      "ok": true,
+      "detail": "声明"
+    },
+    {
+      "name": "heading:2.1 数据来源与指标",
+      "ok": true,
+      "detail": "2.1 数据来源与指标"
+    },
+    {
+      "name": "heading:2.2 样本构建与定义",
+      "ok": true,
+      "detail": "2.2 样本构建与定义"
+    },
+    {
+      "name": "heading:2.3 统计分析与报告",
+      "ok": true,
+      "detail": "2.3 统计分析与报告"
+    },
+    {
+      "name": "heading:2.4 偏倚与缺失",
+      "ok": true,
+      "detail": "2.4 偏倚与缺失"
+    },
+    {
+      "name": "heading:3.1 样本与报告完整性",
+      "ok": true,
+      "detail": "3.1 样本与报告完整性"
+    },
+    {
+      "name": "heading:3.2 2024年行业层非致死伤害部位构成",
+      "ok": true,
+      "detail": "3.2 2024年行业层非致死伤害部位构成"
+    },
+    {
+      "name": "heading:3.3 同国同年致死减非致死配对差",
+      "ok": true,
+      "detail": "3.3 同国同年致死减非致死配对差"
+    },
+    {
+      "name": "heading:3.4 2014年对照、跨年变化与敏感性",
+      "ok": true,
+      "detail": "3.4 2014年对照、跨年变化与敏感性"
+    },
+    {
+      "name": "headings_count_14",
+      "ok": true,
+      "detail": "14"
+    },
+    {
+      "name": "table_captions_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "table_caption:表1 样本流与报告完整度",
+      "ok": true,
+      "detail": "表1 样本流与报告完整度（2014年与2024年）"
+    },
+    {
+      "name": "table_caption:表2 2024年21个行",
+      "ok": true,
+      "detail": "表2 2024年21个行业非致死（D_GE4）伤害部位构成中位份额（%，主样本）"
+    },
+    {
+      "name": "table_caption:表3 2024年同国同年",
+      "ok": true,
+      "detail": "表3 2024年同国同年致死减非致死配对差（百分点，全国层与可报告行业）"
+    },
+    {
+      "name": "table_captions_en_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "table_caption_en:Table 1 Samp",
+      "ok": true,
+      "detail": "Table 1 Sample flow and reporting completeness in 2014 and 2024"
+    },
+    {
+      "name": "table_caption_en:Table 2 Medi",
+      "ok": true,
+      "detail": "Table 2 Median shares of body parts in non-fatal (D_GE4) accidents across 21 industries in 2024 (%, main sample)"
+    },
+    {
+      "name": "table_caption_en:Table 3 With",
+      "ok": true,
+      "detail": "Table 3 Within-country-year fatal minus non-fatal paired differences in 2024 (percentage points, national level and reportable industries)"
+    },
+    {
+      "name": "omml_formula_present",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "omml_contains_share",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_linear_latex_residue",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "formula_label_eq1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "formula_denom_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "superscript_citation_runs_ge_10",
+      "ok": true,
+      "detail": "33"
+    },
+    {
+      "name": "superscript_citation_runs_match_md",
+      "ok": true,
+      "detail": "(33, 33)"
+    },
+    {
+      "name": "refs_16",
+      "ok": true,
+      "detail": "16"
+    },
+    {
+      "name": "all_refs_in_docx",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "refs_numbering_1_to_16",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zh_refs_english_lines_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "zh_refs_english_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zh_refs_selfcite_sfee_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "zh_refs_selfcite_en_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "cn_refs_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tables_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "table_rows_pattern",
+      "ok": true,
+      "detail": "[12, 22, 13]"
+    },
+    {
+      "name": "tables_have_content",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "md_tables_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "table1_cells_match_md",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "table2_cells_match_md",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "table3_cells_match_md",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "t1_ge4_main_25_27",
+      "ok": true,
+      "detail": "D_GE4主样本国家数|25|27"
+    },
+    {
+      "name": "t1_fat_main_12_14",
+      "ok": true,
+      "detail": "FAT主样本国家数（国家层FAT总数不低于20起）|12|14"
+    },
+    {
+      "name": "t1_pair_11_12",
+      "ok": true,
+      "detail": "同国同年主配对数|11|12"
+    },
+    {
+      "name": "t2_D_tie_33.33",
+      "ok": true,
+      "detail": "D 电力与燃气|27|BP5与BP6并列|33.33|33.33|9.52|5.01|4.65|4.50"
+    },
+    {
+      "name": "t2_A_values",
+      "ok": true,
+      "detail": "A 农林渔|28|BP5|39.12|34.73|8.78|5.74|8.42|2.67"
+    },
+    {
+      "name": "t2_U_values",
+      "ok": true,
+      "detail": "U 境外组织|14|BP5|29.17|8.33|0.00|6.76|0.00|0.00"
+    },
+    {
+      "name": "t3_TOTAL_values",
+      "ok": true,
+      "detail": "TOTAL 全国层|12|50.62|−40.14|16.02|8.68|79.5"
+    },
+    {
+      "name": "t3_M_values",
+      "ok": true,
+      "detail": "M 专业科技†|10|73.78|−37.39|−6.11|−3.35|1.0"
+    },
+    {
+      "name": "t3_dagger_6_rows",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "tables_three_line_all",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "table_cell_font_8pt",
+      "ok": true,
+      "detail": "[8.0]"
+    },
+    {
+      "name": "table_header_repeat",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "table_rows_cant_split",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "table_total_width_le_16cm",
+      "ok": true,
+      "detail": "[16.0, 14.99, 16.0]"
+    },
+    {
+      "name": "images_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "images_width_15.0cm",
+      "ok": true,
+      "detail": "[15.0, 15.0, 15.0]"
+    },
+    {
+      "name": "image_heights_ratio",
+      "ok": true,
+      "detail": "[12.74, 13.1, 8.3]"
+    },
+    {
+      "name": "media_3_files",
+      "ok": true,
+      "detail": "['word/media/image1.png', 'word/media/image2.png', 'word/media/image3.png']"
+    },
+    {
+      "name": "media_match_source_png",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "fig_caption_zh_1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_en_1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_pair_1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_zh_2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_en_2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_pair_2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_zh_3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_en_3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_caption_pair_3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fig_sources_mentioned",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "decl:伦理声明：",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "decl:数据与代码可用性：",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "decl:利益冲突声明与基金项目：",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "decl:作者贡献：",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "decl:AI使用声明：",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "decl:报告规范：",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "repo_statement_in_docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "supp_items_8",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "supp_items_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_author_info_footer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_md_artifacts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no_todo_placeholders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_title_page1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_tables_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_figures_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_no_todo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_all_pages_have_content",
+      "ok": true,
+      "detail": "[3443, 1725, 1848, 2034, 2331, 2292, 2007, 1845, 3090, 251, 226, 492]"
+    },
+    {
+      "name": "all_body_paragraphs_in_pdf",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "pdf_total_images_3",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "pdf_page_numbers_1_to_n",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "pdf_minus_sign_preserved",
+      "ok": true,
+      "detail": "−40.14"
+    },
+    {
+      "name": "pdf_dagger_present",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

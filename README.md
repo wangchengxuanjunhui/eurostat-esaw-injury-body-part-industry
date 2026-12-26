@@ -4,18 +4,18 @@ Industry-by-body-part composition and fatal versus non-fatal severity gradient o
 
 - Author: Chengxuan Wang, School of Safety Engineering, China University of Mining and Technology, Xuzhou 221116, Jiangsu, China (ORCID 0009-0002-9609-2968).
 - Target journal: Safety and Environmental Engineering (安全与环境工程).
-- Status: submission package v5 complete. Quality gates: paper_quality_gate 100/100; gate B three-vendor adversarial reviews v1 to v4 addressed through v5; v5 re-review by three vendors (DeepSeek, Qwen2.5-72B, Kimi-K2.6) found no P0 issues; single-column Word/PDF layout, gate A page review and gate C mechanical check pending.
+- Status: submission package v5 complete. Quality gates: paper_quality_gate 100/100; gate B three-vendor adversarial reviews v1 to v4 addressed through v5; v5 re-review by three vendors (DeepSeek, Qwen2.5-72B, Kimi-K2.6) found no P0 issues; single-column Word/PDF submission layout (12 pages, anonymized), gate A page-by-page review PASS, gate C mechanical check FAIL 0 / WARN 0.
 
 ## Repository contents
 
 | Path | Content |
 |---|---|
-| `manuscript/` | Chinese submission manuscript v5 in Markdown (anonymized for double-blind review) and STROBE checklist v5 |
+| `manuscript/` | Chinese submission manuscript v5 in Markdown (anonymized for double-blind review), its single-column Word/PDF submission layout (12 pages, anonymized), and STROBE checklist v5 |
 | `supplementary/` | Supplementary tables S1 to S7 (sample flow and country coverage, 2024 industry coverage and FAT medians, national and counted industries FAT composition, all-industry paired differences, sensitivity analyses, annual series and flags, STROBE checklist v5), Supplementary Figure S1 (PNG, 600 dpi), source CSV, bilingual caption and manifest |
 | `figures/` | Main figures 1 to 3 and Supplementary Figure S1 (PNG, 600 dpi) with source CSVs and `figure_sources.json` |
 | `data/` | Derived aggregate tables from the public ESAW table: country-year panel, composition, paired difference and change tables, `results_stage2.json`, analysis plan, data dictionary and results summary, plus Stage 1 coverage tables |
-| `scripts/` | Stage 1 data fetch and check, Stage 2 build and verification scripts, figure scripts, manuscript build and number traceability scripts for versions 1 to 5, STROBE and supplementary build and verification scripts, gate B prompt builders and vendor runner, self-citation DOI check |
-| `docs/` | Innovation assessment, journal selection and scope alignment, journal self-citation verification, number traceability record v5, adversarial review records v1 to v5, revision records v1 to v5, figure record, supplementary record, compositional constraint multivariate test, author information page, quality gate report |
+| `scripts/` | Stage 1 data fetch and check, Stage 2 build and verification scripts, figure scripts, manuscript build and number traceability scripts for versions 1 to 5, STROBE and supplementary build and verification scripts, gate B prompt builders and vendor runner, self-citation DOI check, single-column Word layout and PDF conversion, layout verification and measurement, gate C extra checks |
+| `docs/` | Innovation assessment, journal selection and scope alignment, journal self-citation verification, number traceability record v5, adversarial review records v1 to v5, revision records v1 to v5, single-column layout verification record, gate A page-by-page records, gate C mechanical check records with JSON outputs, figure record, supplementary record, compositional constraint multivariate test, author information page, quality gate report |
 
 Print-ready 600 dpi TIFF copies of the figures and of Supplementary Figure S1 are kept in the submission package and omitted here to keep the repository small. The PNG files carry the same 600 dpi content.
 
